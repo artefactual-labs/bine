@@ -51,7 +51,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Check workflows and Dependabot configuration
-        uses: jdx/jactionlint@v2.2.0
+        uses: jdx/jactionlint@v2.7.0
         with:
           strict-exit: "true"
 
@@ -72,7 +72,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install Go
-        uses: actions/setup-go@v7.0.0
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
       - name: Install Just
@@ -118,7 +118,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install Go
-        uses: actions/setup-go@v7.0.0
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
       - name: Check mod tidy
@@ -135,7 +135,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install Go
-        uses: actions/setup-go@v7.0.0
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
       - name: Install Just
